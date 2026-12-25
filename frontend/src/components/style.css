@@ -1,0 +1,83 @@
+html, body {
+    padding: 0px;
+}
+
+.lime-green {
+    background-color: #C4F45A
+}
+
+.hot-pink {
+    background-color: #F8799E
+}
+
+.electric-purple {
+    background-color: #7549F5
+}
+
+.almost-black {
+    color: #111111
+}
+
+.space-mono {
+    font-family: 'Space Mono'
+}
+
+.archivo-black {
+    font-family: 'Archivo Black'
+}
+
+p {
+    font-size: clamp(0.8rem, 2vw, 1.5rem) !important;
+    white-space: nowrap;
+}
+
+.logo {
+    padding: clamp(0.4rem, 2vw, 1.5rem) !important;
+}
+
+nav {
+    border-bottom: 7px solid #111111;
+    border-top: 4px solid #111111;
+}
+
+
+.contact-span {
+    font-size: clamp(0.8rem, 2vw, 1.5rem) !important;
+    white-space: nowrap;
+}
+
+.sidebar {
+    top: 0px;
+    left: 0px;
+    width: 250px;
+}
+
+.box-shadow {
+    box-shadow: 5px 5px #111111 !important;
+}
+
+.sidebar {
+    display: flex;
+}
+
+.interactive:active {
+    box-shadow: 2px 2px #111111 !important;
+}
+
+@media (max-width: 992px) {
+    .logo {
+        border: 3.5px solid #111111 !important;
+        box-shadow: 5px 5px #111111 !important;
+    }
+
+    .contact {
+        border: 3.5px solid #111111 !important;
+        box-shadow: 5px 5px #111111 !important;
+    }
+}
+
+@media (max-width: 480px) {
+    nav {
+        padding: 0px !important;
+    }
+}
