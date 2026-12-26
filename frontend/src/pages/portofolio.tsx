@@ -1,6 +1,7 @@
 import './css/portofolio.css'
 
 import Navbar from "../components/navbar"
+import HeroSection from '../components/heroSection'
 
 function Portofolio() {
     return (
@@ -8,9 +9,7 @@ function Portofolio() {
             <Navbar />
 
             <main className="d-flex flex-column container-fluid px-0 ">
-                <div className="hero-section">
-                    
-                </div>
+                <HeroSection />
             </main>
         </>
     )

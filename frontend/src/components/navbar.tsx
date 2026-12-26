@@ -1,8 +1,9 @@
-import './style.css'
+import '../utility.css'
+import './navbarStyle.css'
 
 function Navbar() {
     return (
-        <nav className="container-fluid position-sticky top-0 d-flex justify-content-between align-items-stretch p-lg-0 p-3">
+        <nav className="container-fluid position-sticky top-0 d-flex justify-content-between align-items-stretch p-lg-0 p-3 bg-white">
 
             <div className="col-lg-2 col-md-2 lime-green d-flex justify-content-center align-items-center px-3 py-3 border-end border-black border-4 logo interactive">
                 <p className="space-mono fw-semibold mb-0 d-flex almost-black">
@@ -10,7 +11,7 @@ function Navbar() {
                 </p>
             </div>
 
-            <div className="col-lg-4 justify-content-start z-100 bg-white py-5 sidebar border-end border-black border-4 flex-column position-fixed h-100 align-items-center gap-3 collapse" id='sidebar'>
+            <div className="col-lg-4 justify-content-start bg-white py-5 sidebar border-end border-black border-4 flex-column position-fixed h-100 align-items-center gap-3 collapse" id='sidebar'>
                 <button className='btn hot-pink rounded-0 w-75 box-shadow fs-5 border border-black border-4 w-75 d-flex justify-content-center text-white space-mono fw-semibold mb-4 interactive' type='button' data-bs-toggle="collapse" data-bs-target="#sidebar">Back</button>
                 <a href="#" className="space-mono fw-semibold text-dark text-decoration-none fs-5 box-shadow border border-black border-4 w-75 d-flex justify-content-center">Home</a>
                 <a href="#" className="space-mono fw-semibold text-dark text-decoration-none fs-5 box-shadow border border-black border-4 w-75 d-flex justify-content-center">Skills</a>

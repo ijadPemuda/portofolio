@@ -1,0 +1,27 @@
+html, body {
+    padding: 0px;
+}
+
+.lime-green {
+    background-color: #C4F45A
+}
+
+.hot-pink {
+    background-color: #F8799E
+}
+
+.electric-purple {
+    background-color: #7549F5
+}
+
+.almost-black {
+    color: #111111
+}
+
+.space-mono {
+    font-family: 'Space Mono'
+}
+
+.archivo-black {
+    font-family: 'Archivo Black'
+}
