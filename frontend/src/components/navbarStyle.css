@@ -24,16 +24,8 @@ nav {
     width: 250px;
 }
 
-.box-shadow {
-    box-shadow: 5px 5px #111111 !important;
-}
-
 .sidebar {
     display: flex;
-}
-
-.interactive:active {
-    box-shadow: 2px 2px #111111 !important;
 }
 
 @media (max-width: 992px) {

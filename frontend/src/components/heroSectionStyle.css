@@ -10,4 +10,38 @@
 
 .header {
     font-size: 85px !important;
+    line-height: 85px;
+}
+
+.right-side {
+    padding-inline: 120px;
+}
+
+.profile-parent {
+    position: relative;
+    width: 90%;
+
+    aspect-ratio: 1 / 1;
+}
+
+.profile {
+    position: relative;
+    top: 20px;
+    left: -20px;
+
+    background-image: url('../assets/github-profile.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.profile-card {
+    position: absolute;
+
+    bottom: -90px;
+    right: -50px;
+}
+
+.profile-card p {
+    font-size: 13px !important;
 }
